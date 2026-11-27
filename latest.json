@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "1.9",
-  "versionCode": 10,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.9-release.apk",
+  "version": "2.0",
+  "versionCode": 11,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.0-release.apk",
   "size": 2764116,
-  "sha256": "221a645f414e729ecfa0ee3e4d8d7a4bd16a08275bc6e2574480e7795e708c2e",
+  "sha256": "0c06c9623413ca2681ba570475e0a1a5a38280c435f92ce82939e10f907b21a0",
   "date": "2026-11-27",
-  "notes": "Version 1.9\n- App-Symbol zeigt jetzt Coach Kong"
+  "notes": "Version 2.0\n- Alte Strichfiguren entfernt, Coach Kong zeigt alle Übungen\n- Kong-Video wird vollständig angezeigt"
 }
