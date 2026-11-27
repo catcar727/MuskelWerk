@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "1.0",
-  "versionCode": 1,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.0-release.apk",
-  "size": 435205,
-  "sha256": "becd256090534888a5766f4d6036fe5e38f649754e34e67d90a62cb0d5f3ce96",
+  "version": "1.1",
+  "versionCode": 2,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.1-release.apk",
+  "size": 443397,
+  "sha256": "0d5ea9882e265fafe1297f2a61b6aea752902c25a80e1a5178bf72da0dae4a5a",
   "date": "2026-11-27",
-  "notes": "Erste Version\n- 3-Tage-Plan Oberkörper / Unterkörper / Arme & Bauch\n- Sätze eintragen mit Steigerungs-Vorschlag, Pausen-Timer, Anleitungen\n- Verlauf mit Fortschritts-Kurve"
+  "notes": "Version 1.1\n- Animierte Figuren zeigen jede Übung vor\n- Neues animiertes Logo (Doppel-Bizeps)\n- Urkunde mit Stempeln und Trainer-Sprüchen, als Bild teilbar\n- Knöpfe auf der Urkunden-Seite überlappen nicht mehr"
 }
