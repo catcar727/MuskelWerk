@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.0",
-  "versionCode": 11,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.0-release.apk",
-  "size": 2764116,
-  "sha256": "0c06c9623413ca2681ba570475e0a1a5a38280c435f92ce82939e10f907b21a0",
-  "date": "2026-11-27",
-  "notes": "Version 2.0\n- Alte Strichfiguren entfernt, Coach Kong zeigt alle Übungen\n- Kong-Video wird vollständig angezeigt"
+  "version": "2.1",
+  "versionCode": 12,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.1-release.apk",
+  "size": 2530644,
+  "sha256": "f22d22ca4e79f14c7c470bb89b14b52810d370a14f10ba9ab4a6e45da7a11395",
+  "date": "2026-11-28",
+  "notes": "Version 2.1\n- Rudern jetzt stehend am Kabelturm mit beiden roten Griffen\n- Kong-Videos zeigen den ganzen Körper inklusive Füße"
 }
