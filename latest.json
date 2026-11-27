@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.1",
-  "versionCode": 12,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.1-release.apk",
-  "size": 2530644,
-  "sha256": "f22d22ca4e79f14c7c470bb89b14b52810d370a14f10ba9ab4a6e45da7a11395",
+  "version": "2.2",
+  "versionCode": 13,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.2-release.apk",
+  "size": 4960686,
+  "sha256": "a910f510f937aec115cbe2c9329185587fe89edb4e23bbb3a53f1dd406e2cf3a",
   "date": "2026-11-28",
-  "notes": "Version 2.1\n- Rudern jetzt stehend am Kabelturm mit beiden roten Griffen\n- Kong-Videos zeigen den ganzen Körper inklusive Füße"
+  "notes": "Version 2.2\n- Kong-Videos teilen: mit MuskelWerk-Wasserzeichen und Spruch"
 }
