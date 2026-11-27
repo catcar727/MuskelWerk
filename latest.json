@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "1.1",
-  "versionCode": 2,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.1-release.apk",
+  "version": "1.2",
+  "versionCode": 3,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.2-release.apk",
   "size": 443397,
-  "sha256": "0d5ea9882e265fafe1297f2a61b6aea752902c25a80e1a5178bf72da0dae4a5a",
+  "sha256": "4ee78f599b1059828b35501aeae5af794525ace7375d0dea8aa8b59636366c56",
   "date": "2026-11-27",
-  "notes": "Version 1.1\n- Animierte Figuren zeigen jede Übung vor\n- Neues animiertes Logo (Doppel-Bizeps)\n- Urkunde mit Stempeln und Trainer-Sprüchen, als Bild teilbar\n- Knöpfe auf der Urkunden-Seite überlappen nicht mehr"
+  "notes": "Version 1.2\n- Scheiben-Rechner: zeigt, was du auflegst\n- Steigerung nur auf Gewichte, die deine Scheiben hergeben\n- Rudern auf dem Latzug-Sitz mit V-Griff\n- Geräte und Alternativen passend zu deinen Fotos"
 }
