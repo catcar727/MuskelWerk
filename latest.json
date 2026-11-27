@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "1.3",
-  "versionCode": 4,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.3-release.apk",
-  "size": 447493,
-  "sha256": "3eb0cbee69627f74240ef0597741257a2849de046f41830dafcca5507dad8d18",
+  "version": "1.4",
+  "versionCode": 5,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.4-release.apk",
+  "size": 443397,
+  "sha256": "08c85414faf97fbb1e55e1b877ba8bcf29da4fd8fe323bc61569b515ec0ea956",
   "date": "2026-11-27",
-  "notes": "Version 1.3\n- Buddy ist da: Start-Intro mit kleiner Hantelscheibe\n- Buddy begrüßt dich in der Einführung und feiert nach dem Training"
+  "notes": "Version 1.4\n- Urkunde: Trainer-Spruch steht groß im roten Stempel – direkt teilen"
 }
