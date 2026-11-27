@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "1.4",
-  "versionCode": 5,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.4-release.apk",
-  "size": 443397,
-  "sha256": "08c85414faf97fbb1e55e1b877ba8bcf29da4fd8fe323bc61569b515ec0ea956",
+  "version": "1.5",
+  "versionCode": 6,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-1.5-release.apk",
+  "size": 1012932,
+  "sha256": "d686a44fabf83787fa5b89ccabdc1a7341bc3715d49b7a67da4bfc3a40e4a325",
   "date": "2026-11-27",
-  "notes": "Version 1.4\n- Urkunde: Trainer-Spruch steht groß im roten Stempel – direkt teilen"
+  "notes": "Version 1.5\n- Coach Kong: Intro-Video, neues App-Symbol, Begrüßung und Jubel\n- Erstes Vorführ-Video: Trizepsdrücken am Seil"
 }
