@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.5",
-  "versionCode": 16,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.5-release.apk",
-  "size": 5407150,
-  "sha256": "da460d3ef271e9ae538c5301a53b736b038b83fdb817ec77e95a723cd67e171e",
+  "version": "2.6",
+  "versionCode": 17,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.6-release.apk",
+  "size": 5374382,
+  "sha256": "507065c494c90e740c5a8b6063dbf99f6dcaab915be930bb7b6f1b84b032780e",
   "date": "2026-12-01",
-  "notes": "Training teilen mit Coach-Kong-Bildern und Sprüchen, direkt nach dem Training und aus „Meine Trainings“"
+  "notes": "Neues Intro mit dem GoRilla-MuskelWerk-Abzeichen"
 }
