@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.7",
-  "versionCode": 18,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.7-release.apk",
-  "size": 5374382,
-  "sha256": "899d3f818428a4bb63ffa7a3edb8f5d04cd7b8e36dd5c43cf7a967efedf86d3e",
+  "version": "2.8",
+  "versionCode": 19,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.8-release.apk",
+  "size": 5460398,
+  "sha256": "fed4ec750aa20c8de70c06dfd659d69b2bd139658a48835e481a2d0d596cffe1",
   "date": "2026-12-01",
-  "notes": "Intro: Kellerstudio seit 2026"
+  "notes": "Intro: Coach Kong spannt im Abzeichen die Bizeps an"
 }
