@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.3",
-  "versionCode": 14,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.3-release.apk",
-  "size": 4964782,
-  "sha256": "5aa32c6eaf6397752a67d0fb62499c88934f619ac7c805339d65326538f6d20b",
+  "version": "2.4",
+  "versionCode": 15,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.4-release.apk",
+  "size": 4968878,
+  "sha256": "04e0ab3e8721f59a2a87a7093ba89ab1a10ae08ca9b70636a83a874a6d467b59",
   "date": "2026-12-01",
-  "notes": "Version 2.3\n- YouTube & Musik im Training steuern (Titel, Play/Pause, ±10 s, weiter/zurück)\n- Neuigkeiten als Vollbild"
+  "notes": "Daumen-Bewertung pro Satz (leicht/passend/zu schwer) und Gewichts-Empfehlung aus dem Durchschnitt der letzten Trainings"
 }
