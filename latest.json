@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.9",
-  "versionCode": 20,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.9-release.apk",
-  "size": 5423534,
-  "sha256": "c775549068c78a7e35be6e2f513b6a1480174311504a96701f0bced2c84844a3",
+  "version": "3.0",
+  "versionCode": 21,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.0-release.apk",
+  "size": 5353905,
+  "sha256": "74efc10de97b217e5bf38be0bdc2e358cdf9c65aafe4a70346622441f89b06f2",
   "date": "2026-12-01",
-  "notes": "Intro: Kong lehnt den rechten Arm aus dem Abzeichen und spannt an"
+  "notes": "Neuer Name: GoRilla MuskelWerk – Intro als Abzeichen-Bild"
 }
