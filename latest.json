@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.6",
-  "versionCode": 17,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.6-release.apk",
+  "version": "2.7",
+  "versionCode": 18,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.7-release.apk",
   "size": 5374382,
-  "sha256": "507065c494c90e740c5a8b6063dbf99f6dcaab915be930bb7b6f1b84b032780e",
+  "sha256": "899d3f818428a4bb63ffa7a3edb8f5d04cd7b8e36dd5c43cf7a967efedf86d3e",
   "date": "2026-12-01",
-  "notes": "Neues Intro mit dem GoRilla-MuskelWerk-Abzeichen"
+  "notes": "Intro: Kellerstudio seit 2026"
 }
