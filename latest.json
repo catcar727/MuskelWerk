@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.8",
-  "versionCode": 19,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.8-release.apk",
-  "size": 5460398,
-  "sha256": "fed4ec750aa20c8de70c06dfd659d69b2bd139658a48835e481a2d0d596cffe1",
+  "version": "2.9",
+  "versionCode": 20,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.9-release.apk",
+  "size": 5423534,
+  "sha256": "c775549068c78a7e35be6e2f513b6a1480174311504a96701f0bced2c84844a3",
   "date": "2026-12-01",
-  "notes": "Intro: Coach Kong spannt im Abzeichen die Bizeps an"
+  "notes": "Intro: Kong lehnt den rechten Arm aus dem Abzeichen und spannt an"
 }
