@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "2.2",
-  "versionCode": 13,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.2-release.apk",
-  "size": 4960686,
-  "sha256": "a910f510f937aec115cbe2c9329185587fe89edb4e23bbb3a53f1dd406e2cf3a",
-  "date": "2026-11-28",
-  "notes": "Version 2.2\n- Kong-Videos teilen: mit MuskelWerk-Wasserzeichen und Spruch"
+  "version": "2.3",
+  "versionCode": 14,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/muskelwerk-2.3-release.apk",
+  "size": 4964782,
+  "sha256": "5aa32c6eaf6397752a67d0fb62499c88934f619ac7c805339d65326538f6d20b",
+  "date": "2026-12-01",
+  "notes": "Version 2.3\n- YouTube & Musik im Training steuern (Titel, Play/Pause, ±10 s, weiter/zurück)\n- Neuigkeiten als Vollbild"
 }
