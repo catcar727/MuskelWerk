@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.0",
-  "versionCode": 21,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.0-release.apk",
-  "size": 5353905,
-  "sha256": "74efc10de97b217e5bf38be0bdc2e358cdf9c65aafe4a70346622441f89b06f2",
+  "version": "3.1",
+  "versionCode": 22,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.1-release.apk",
+  "size": 5486511,
+  "sha256": "15697c87daf24085f5646e234f54f697ae0c4bbe226f7dadd1189a2521c4baa5",
   "date": "2026-12-01",
-  "notes": "Neuer Name: GoRilla MuskelWerk – Intro als Abzeichen-Bild"
+  "notes": "4 Homescreen-Widgets und Trainings-Erinnerungen"
 }
