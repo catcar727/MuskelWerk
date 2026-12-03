@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.1",
-  "versionCode": 22,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.1-release.apk",
-  "size": 5486511,
-  "sha256": "15697c87daf24085f5646e234f54f697ae0c4bbe226f7dadd1189a2521c4baa5",
-  "date": "2026-12-01",
-  "notes": "4 Homescreen-Widgets und Trainings-Erinnerungen"
+  "version": "3.2",
+  "versionCode": 23,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.2-release.apk",
+  "size": 5468888,
+  "sha256": "799c383538e6c4165f0daf0ce789a15a9b86492e2ca32bc8eb3222622b4c07b5",
+  "date": "2026-12-03",
+  "notes": "Neuer, dauerhaft gespeicherter App-Schlüssel"
 }
