@@ -36,7 +36,8 @@ import java.util.List;
 /** GoRilla MuskelWerk Uhr – komplett selbst gezeichnet für das runde Display. */
 public class MainActivity extends Activity {
     static final int GOLD = Color.parseColor("#D4AF37"), GOLD_D = Color.parseColor("#8A7124"), MU = Color.parseColor("#8A8A8A"),
-            LINE = Color.parseColor("#262626"), RED = Color.parseColor("#E5484D"), WHITE = Color.WHITE;
+            LINE = Color.parseColor("#262626"), RED = Color.parseColor("#E5484D"), WHITE = Color.WHITE,
+            GREEN = Color.parseColor("#3FBF6A"), ORANGE = Color.parseColor("#F08A3C");
 
     enum Screen { HOME, TRAIN, REST, SUMMARY }
 
@@ -105,10 +106,10 @@ public class MainActivity extends Activity {
         buzz(30);
     }
 
-    private void setDone() {
+    private void setDone(int feel) {
         JSONObject a = Store.active(this);
         if (a == null) return;
-        boolean all = Train.completeSet(this, a);
+        boolean all = Train.completeSet(this, a, feel);
         buzz(40);
         if (all) finishTraining(); else { screen = Screen.REST; focusKg = true; }
     }
@@ -309,16 +310,30 @@ public class MainActivity extends Activity {
             // Werte-Kästen: Gewicht und Wiederholungen (Lünette ändert den gewählten Wert)
             box(c, 150, 236, "kg", Train.fmtKg(x.optDouble("kg", 0)), focusKg, () -> { focusKg = true; invalidate(); });
             box(c, 300, 236, "Wdh.", String.valueOf(x.optInt("r", e.repsLo)), !focusKg, () -> { focusKg = false; invalidate(); });
-            boolean up = a.optJSONObject("up") != null && a.optJSONObject("up").optBoolean(e.id);
-            text(c, up ? "▲ Steigerung empfohlen · Ziel " + e.repsLo + "–" + e.repsHi : "Ziel " + e.repsLo + "–" + e.repsHi + " Wdh. · Lünette drehen", 225, 296, 12, up ? GOLD : MU, med, Paint.Align.CENTER);
+            int up = a.optJSONObject("up") != null ? a.optJSONObject("up").optInt(e.id, 0) : 0;
+            String hint = up > 0 ? "▲ Steigern · Ziel " : up < 0 ? "▼ Etwas leichter · Ziel " : "Ziel ";
+            text(c, hint + e.repsLo + "–" + e.repsHi + " Wdh.", 225, 290, 12, up > 0 ? GOLD : up < 0 ? ORANGE : MU, med, Paint.Align.CENTER);
             text(c, "‹", 44, 242, 34, MU, light, Paint.Align.CENTER);
             text(c, "›", 406, 242, 34, MU, light, Paint.Align.CENTER);
             zone(14, 190, 56, 90, () -> { Train.move(getContext(), a, -1); invalidate(); });
             zone(380, 190, 56, 90, () -> { Train.move(getContext(), a, 1); invalidate(); });
-            if (o >= 0) pill(c, 225, 344, 220, 58, GOLD, "✓  Satz fertig", Color.BLACK, MainActivity.this::setDone);
-            else pill(c, 225, 344, 220, 58, GOLD, "Nächste Übung", Color.BLACK, () -> { Train.move(getContext(), a, 1); invalidate(); });
-            text(c, "Training beenden", 225, 400, 12, MU, med, Paint.Align.CENTER);
-            zone(150, 382, 150, 30, () -> { finishTraining(); invalidate(); });
+            if (o >= 0) {
+                // Daumen wie in der Handy-App: Satz fertig + Gefühl in einem Tipp
+                thumb(c, 150, 346, GREEN, "👍", "leicht", () -> setDone(1));
+                thumb(c, 225, 346, ORANGE, "👊", "passend", () -> setDone(2));
+                thumb(c, 300, 346, RED, "👎", "zu schwer", () -> setDone(3));
+            } else pill(c, 225, 344, 220, 58, GOLD, "Nächste Übung", Color.BLACK, () -> { Train.move(getContext(), a, 1); invalidate(); });
+            text(c, "Training beenden", 225, 414, 11, MU, med, Paint.Align.CENTER);
+            zone(150, 400, 150, 26, () -> { finishTraining(); invalidate(); });
+        }
+
+        void thumb(Canvas c, float cx, float cy, int color, String emoji, String label, Runnable r) {
+            p.setStyle(Paint.Style.FILL); p.setColor(color);
+            c.drawCircle(u(cx), u(cy), u(30), p);
+            tp.setTypeface(Typeface.DEFAULT); tp.setTextSize(u(26)); tp.setTextAlign(Paint.Align.CENTER); tp.setColor(Color.WHITE);
+            c.drawText(emoji, u(cx), u(cy + 9), tp);
+            text(c, label, cx, cy + 46, 10, color, med, Paint.Align.CENTER);
+            hits.add(new Object[]{new RectF(u(cx - 36), u(cy - 36), u(cx + 36), u(cy + 50)), r});
         }
 
         void box(Canvas c, float cx, float cy, String label, String val, boolean focus, Runnable r) {
@@ -340,6 +355,8 @@ public class MainActivity extends Activity {
             int col = left <= 10_000 ? RED : GOLD;
             ring(c, 206, 360f * frac, col, 12);
             text(c, "PAUSE", 225, 120, 13, col, med, Paint.Align.CENTER);
+            int lf = a.optInt("lastF", 0);
+            if (lf > 0) text(c, lf == 1 ? "👍 leicht" : lf == 2 ? "👊 passend" : "👎 zu schwer", 225, 146, 12, lf == 1 ? GREEN : lf == 2 ? ORANGE : RED, med, Paint.Align.CENTER);
             text(c, Train.fmtT((left + 999) / 1000), 225, 222, 92, WHITE, light, Paint.Align.CENTER);
             int hr = TrainService.hr;
             heart(c, 205, 258, 7, RED);
@@ -365,8 +382,18 @@ public class MainActivity extends Activity {
                 kv(c, 330, 214, String.valueOf(s.optLong("vol")), "KG VOLUMEN");
                 kv(c, 170, 286, s.optInt("hrAvg") > 0 ? String.valueOf(s.optInt("hrAvg")) : "–", "Ø PULS");
                 kv(c, 280, 286, s.optInt("hrMax") > 0 ? String.valueOf(s.optInt("hrMax")) : "–", "MAX PULS");
+                int[] fc = new int[4]; JSONObject ee = s.optJSONObject("e");
+                if (ee != null) for (java.util.Iterator<String> it = ee.keys(); it.hasNext(); ) {
+                    org.json.JSONArray arr = ee.optJSONArray(it.next()); if (arr == null) continue;
+                    for (int k = 0; k < arr.length(); k++) { JSONObject x = arr.optJSONObject(k); if (x != null && x.optBoolean("ok")) fc[Math.max(0, Math.min(3, x.optInt("f", 0)))]++; }
+                }
+                if (fc[1] + fc[2] + fc[3] > 0) {
+                    text(c, "👍 " + fc[1], 160, 322, 13, GREEN, med, Paint.Align.CENTER);
+                    text(c, "👊 " + fc[2], 225, 322, 13, ORANGE, med, Paint.Align.CENTER);
+                    text(c, "👎 " + fc[3], 290, 322, 13, RED, med, Paint.Align.CENTER);
+                }
             }
-            pill(c, 225, 360, 170, 52, GOLD, "Fertig", Color.BLACK, () -> { screen = Screen.HOME; summary = null; invalidate(); });
+            pill(c, 225, 372, 170, 48, GOLD, "Fertig", Color.BLACK, () -> { screen = Screen.HOME; summary = null; invalidate(); });
         }
 
         void kv(Canvas c, float x, float y, String v, String l) {

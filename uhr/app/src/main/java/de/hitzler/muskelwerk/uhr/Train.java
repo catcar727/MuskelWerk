@@ -37,26 +37,48 @@ final class Train {
         return n;
     }
 
-    /** Vorschlag wie in der Handy-App: letztes Gewicht, +Steigerung wenn alle Sätze das obere Wiederholungsziel erreicht haben. */
-    static float[] suggest(Context c, Plan.Ex e) {
-        JSONArray last = Store.lastSets(c, e.id);
-        float kg = e.dev.equals("kh") ? 5f : 10f;
-        int r = e.repsLo;
-        boolean up = false;
-        if (last != null && last.length() > 0) {
-            float mx = 0; boolean allTop = true; int rr = 0;
-            for (int i = 0; i < last.length(); i++) {
-                JSONObject x = last.optJSONObject(i);
-                if (x == null || !x.optBoolean("ok")) { allTop = false; continue; }
-                mx = Math.max(mx, (float) x.optDouble("kg", 0));
-                rr = Math.max(rr, x.optInt("r", 0));
-                if (x.optInt("r", 0) < e.repsHi) allTop = false;
-            }
-            if (mx > 0) kg = mx;
-            if (rr > 0) r = Math.min(rr, e.repsHi);
-            if (allTop && mx > 0) { kg = mx + e.inc; r = e.repsLo; up = true; }
+    /** Bewertung eines Trainings wie in der Handy-App: Daumen (grün +1, orange 0, rot −1,2) + Wiederholungen (≥ oben +0,8, < unten −0,8). */
+    static double score(Plan.Ex e, java.util.List<JSONObject> sets) {
+        double sum = 0;
+        for (JSONObject x : sets) {
+            double v = 0; int f = x.optInt("f", 0), r = x.optInt("r", 0);
+            if (f == 1) v += 1; else if (f == 3) v -= 1.2;
+            if (r >= e.repsHi) v += 0.8; else if (r < e.repsLo) v -= 0.8;
+            sum += v;
         }
-        return new float[]{kg, r, up ? 1 : 0};
+        return sets.isEmpty() ? 0 : sum / sets.size();
+    }
+
+    /** Vorschlag: Gewicht aus dem letzten Training, Ø-Wert aus bis zu 3 Trainings mit gleichem Gewicht → ▲ steigern / ● halten / ▼ runter. */
+    static float[] suggest(Context c, Plan.Ex e) {
+        java.util.List<java.util.List<JSONObject>> H = new java.util.ArrayList<>();
+        JSONArray hist = Store.history(c);
+        for (int i = hist.length() - 1; i >= 0 && H.size() < 3; i--) {
+            JSONObject s = hist.optJSONObject(i); if (s == null) continue;
+            JSONObject ee = s.optJSONObject("e"); if (ee == null || !ee.has(e.id)) continue;
+            JSONArray arr = ee.optJSONArray(e.id); java.util.List<JSONObject> ok = new java.util.ArrayList<>();
+            for (int k = 0; k < arr.length(); k++) { JSONObject x = arr.optJSONObject(k); if (x != null && x.optBoolean("ok")) ok.add(x); }
+            if (!ok.isEmpty()) H.add(ok);
+        }
+        float kg = e.dev.equals("kh") ? 5f : 10f; int r = e.repsLo; int dir = 0;
+        if (H.isEmpty()) return new float[]{kg, r, 0};
+        double lk = 0; for (JSONObject x : H.get(0)) lk = Math.max(lk, x.optDouble("kg", 0));
+        kg = (float) lk;
+        double ws = 0, sc = 0; int[] W = {3, 2, 1}; boolean allTop = true;
+        for (int i = 0; i < H.size(); i++) {
+            double mk = 0; for (JSONObject x : H.get(i)) mk = Math.max(mk, x.optDouble("kg", 0));
+            if (Math.abs(mk - lk) > 0.01) break;
+            java.util.List<JSONObject> t = new java.util.ArrayList<>();
+            for (JSONObject x : H.get(i)) if (Math.abs(x.optDouble("kg", 0) - lk) < 0.01) t.add(x);
+            sc += W[i] * score(e, t); ws += W[i];
+        }
+        for (JSONObject x : H.get(0)) if (Math.abs(x.optDouble("kg", 0) - lk) < 0.01 && x.optInt("r", 0) < e.repsHi) allTop = false;
+        double avg = ws > 0 ? sc / ws : 0;
+        int lr = 0; for (JSONObject x : H.get(0)) lr = Math.max(lr, x.optInt("r", 0));
+        if (lr > 0) r = Math.min(Math.max(lr, e.repsLo), e.repsHi);
+        if (lk > 0 && (avg >= 0.9 || (avg >= 0.3 && allTop))) { kg = (float) (lk + e.inc); r = e.repsLo; dir = 1; }
+        else if (lk > 0 && avg <= -0.6) { kg = (float) Math.max(0, lk - e.inc); dir = -1; }
+        return new float[]{kg, r, dir};
     }
 
     static JSONObject start(Context c, String dayId) {
@@ -80,7 +102,7 @@ final class Train {
                     s.put(o);
                 }
                 e.put(k, s);
-                if (sg[2] > 0) up.put(k, true);
+                if (sg[2] != 0) up.put(k, (int) sg[2]);
             }
             a.put("e", e);
             a.put("up", up);
@@ -117,7 +139,7 @@ final class Train {
     }
 
     /** Satz abhaken; startet die Pause. Gibt true zurück, wenn alle Sätze erledigt sind. */
-    static boolean completeSet(Context c, JSONObject a) {
+    static boolean completeSet(Context c, JSONObject a, int feel) {
         try {
             Plan.Day d = day(a);
             Plan.Ex e = curEx(a);
@@ -126,6 +148,8 @@ final class Train {
             if (i < 0) return allDone(a);
             JSONObject x = s.getJSONObject(i);
             x.put("ok", true);
+            x.put("f", feel);
+            a.put("lastF", feel);
             x.put("at", System.currentTimeMillis());
             for (int j = i + 1; j < s.length(); j++) {
                 JSONObject y = s.getJSONObject(j);
@@ -181,6 +205,7 @@ final class Train {
                     if (x.optBoolean("ok")) {
                         JSONObject y = new JSONObject();
                         y.put("kg", x.optDouble("kg")); y.put("r", x.optInt("r")); y.put("ok", true);
+                        if (x.optInt("f", 0) > 0) y.put("f", x.optInt("f"));
                         dst.put(y); vol += x.optDouble("kg") * x.optInt("r"); n++;
                     }
                 }
