@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.2",
-  "versionCode": 23,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.2-release.apk",
-  "size": 5468888,
-  "sha256": "799c383538e6c4165f0daf0ce789a15a9b86492e2ca32bc8eb3222622b4c07b5",
+  "version": "3.3",
+  "versionCode": 24,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.3-release.apk",
+  "size": 5469512,
+  "sha256": "c7ed94053f5ceb86c0de9592a49b31175adfaf1b698b59faca3dd0c05a4f847f",
   "date": "2026-12-03",
-  "notes": "Neuer, dauerhaft gespeicherter App-Schlüssel"
+  "notes": "Eingabe nur in der ausgefüllten Zeile, Zeile bleibt über der Tastatur sichtbar"
 }
