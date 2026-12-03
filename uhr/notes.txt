@@ -1,0 +1,6 @@
+GoRilla MuskelWerk Uhr 1.0
+- Dein MuskelWerk-Plan auf der Uhr: Oberkörper, Unterkörper, Arme & Bauch – gleiche Übungen, 3 Sätze, Pausen 1:30 / 1:00
+- Pausen-Timer als Ring mit Vibration 10 Sekunden vorher und am Ende, +15 s und Überspringen
+- Satz abhaken, Gewicht und Wiederholungen per Lünette, Steigerungs-Vorschlag
+- Live-Puls mit Ø und Maximum, Trainingsdauer, Zusammenfassung mit Volumen
+- Infofelder fürs Zifferblatt: Pause, Übung, Fortschritt, Trainings der Woche

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <string name="c_rest">GoRilla: Pause</string>
+    <string name="c_ex">GoRilla: Übung</string>
+    <string name="c_prog">GoRilla: Sätze</string>
+    <string name="c_week">GoRilla: Woche</string>
+</resources>
