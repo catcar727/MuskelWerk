@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.7",
-  "versionCode": 28,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.7-release.apk",
-  "size": 6134932,
-  "sha256": "e9a9923a547609a60164f4dea70a5347a8e1befab0db7f97516d60b947e03497",
+  "version": "3.8",
+  "versionCode": 29,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.8-release.apk",
+  "size": 5796571,
+  "sha256": "ac22e5d419209aa3e5c6115eb89ca6004d0fec9784b8fbbbfd3390c752d8f7b8",
   "date": "2026-12-03",
-  "notes": "Echtes Gorilla-Brüllen, Gongs, Klingeltöne und 3-2-1-Countdown"
+  "notes": "Nur noch Gorilla-Brüllen und zwei Gongs als Pausenton"
 }
