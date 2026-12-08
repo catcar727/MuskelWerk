@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.5",
-  "versionCode": 26,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.5-release.apk",
-  "size": 5473136,
-  "sha256": "5ad88c700dc9a9755d5d30018d53aa212323d2c0895381644c9d9e6dd469f856",
+  "version": "3.6",
+  "versionCode": 27,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.6-release.apk",
+  "size": 5749332,
+  "sha256": "4f4e0fe4ce188abfc6ec24dda417be6219048d785e43bd869217d3e45ddaa555",
   "date": "2026-12-03",
-  "notes": "Neues Gerät: verstellbare Flach- und Schrägbank – neuer Trainingsplan"
+  "notes": "Neue Pausentöne – Gorilla-Brüllen & Co. zur Auswahl"
 }
