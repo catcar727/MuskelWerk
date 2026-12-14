@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.8",
-  "versionCode": 29,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.8-release.apk",
-  "size": 5796571,
-  "sha256": "ac22e5d419209aa3e5c6115eb89ca6004d0fec9784b8fbbbfd3390c752d8f7b8",
+  "version": "3.9",
+  "versionCode": 30,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.9-release.apk",
+  "size": 5773469,
+  "sha256": "26e3ee7561b8e3c4f633d071ab810267522fe35057909c57a9ccc2dcc9ed8b2c",
   "date": "2026-12-03",
-  "notes": "Nur noch Gorilla-Brüllen und zwei Gongs als Pausenton"
+  "notes": "Gewicht automatisch steigern nach grün/orange, Musik läuft nach dem Pausenton weiter"
 }
