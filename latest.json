@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "3.9",
-  "versionCode": 30,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-3.9-release.apk",
-  "size": 5773469,
-  "sha256": "26e3ee7561b8e3c4f633d071ab810267522fe35057909c57a9ccc2dcc9ed8b2c",
+  "version": "4.0",
+  "versionCode": 31,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-4.0-release.apk",
+  "size": 5777565,
+  "sha256": "09f5978fc9cf4c37c25431b73e29ee9cbc5a39c0b4bc8e49788d2cbccffb75e0",
   "date": "2026-12-03",
-  "notes": "Gewicht automatisch steigern nach grün/orange, Musik läuft nach dem Pausenton weiter"
+  "notes": "Trainieren als Mann oder Frau – neuer Frauen-Plan Bauch, Beine, Po mit 9 neuen Übungen"
 }
