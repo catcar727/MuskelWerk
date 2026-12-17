@@ -1,11 +1,11 @@
 {
   "app": "MuskelWerk",
   "package": "de.hitzler.muskelwerk",
-  "version": "4.2",
-  "versionCode": 33,
-  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-4.2-release.apk",
-  "size": 5764187,
-  "sha256": "8001d6f23241bf00cc38390dd2eb6b59406e0c692dec58c090c4c5d6f149599d",
+  "version": "4.3",
+  "versionCode": 34,
+  "url": "https://raw.githubusercontent.com/catcar727/MuskelWerk/main/apk/gorilla-muskelwerk-4.3-release.apk",
+  "size": 5764783,
+  "sha256": "e5ceecfde67fa7a68c3da861bf58f0ab1a8f2dd98df3b3eb3254b9704e006d55",
   "date": "2026-12-03",
-  "notes": "Daumen automatisch aus Wiederholungen, Gesamtgefühl, Trainingsauswertung mit Plan fürs nächste Mal"
+  "notes": "Teilen-Bild mit Plus/Minus zum letzten Training"
 }
